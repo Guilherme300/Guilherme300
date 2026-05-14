@@ -89,18 +89,6 @@ Strategic dashboard focused on KPI visualization and sales performance.
 * Performance Optimization
 * Scalable Backend Engineering
 
----
-
-# 📈 GitHub Stats
-
-```md
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Guilherme300&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Guilherme300&layout=compact&theme=tokyonight)
-```
-
----
-
 # 🌎 Connect With Me
 
 * 📧 Email: [guiamorim1815@gmail.com](mailto:guiamorim1815@gmail.com)
